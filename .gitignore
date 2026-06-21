@@ -1,0 +1,5 @@
+
+*.png  #anything .png don't see it 
+*.jpg
+
+.env
